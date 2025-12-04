@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+	<meta charset="UTF-8">
+	<title>金融專業顧問｜會員訂閱頁</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<style>
+		body {
+			font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+			line-height: 1.6;
+			margin: 0;
+			padding: 0;
+			background: #f3f4f6;
+		}
+		header, footer {
+			padding: 16px 24px;
+			background: linear-gradient(135deg, #020617, #0f172a 45%, #1e293b);
+			color: #fff;
+		}
+		header h1 {
+			margin: 0 0 4px 0;
+		}
+		main {
+			max-width: 960px;
+			margin: 0 auto;
+			padding: 24px 16px 48px;
+		}
+		.section {
+			margin-bottom: 24px;
+			padding: 20px 18px;
+			border-radius: 10px;
+			background: #ffffff;
+			box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+		}
+		.section h2 {
+			margin-top: 0;
+		}
+		.button {
+			display: inline-block;
+			padding: 8px 16px;
+			border-radius: 999px;
+			text-decoration: none;
+			font-size: 14px;
+			border: 1px solid #0f172a;
+			color: #0f172a;
+			background: #ffffff;
+			cursor: pointer;
+		}
+		.button.primary {
+			background: #0f172a;
+			color: #ffffff;
+		}
+		.button + .button {
+			margin-left: 8px;
+		}
+		.member-badge {
+			display: inline-block;
+			font-size: 12px;
+			color: #f97316;
+			background: #ffedd5;
+			border-radius: 999px;
+			padding: 2px 10px;
+			margin-left: 6px;
+		}
+		/* 會員限定區塊預設鎖住 */
+		.member-only.member-locked .member-content {
+			filter: blur(6px);
+			position: relative;
+		}
+		.member-only.member-locked {
+			position: relative;
+			overflow: hidden;
+		}
+		.member-only.member-locked::after {
+			content: "此內容僅限月費會員，請先登入並完成會員開通。";
+			position: absolute;
+			inset: 0;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			background: rgba(15, 23, 42, 0.78);
+			color: #ffffff;
+			padding: 16px;
+			text-align: center;
+			font-size: 14px;
+		}
+		input[type="email"],
+		input[type="password"] {
+			width: 100%;
+			max-width: 320px;
+			padding: 8px;
+			border-radius: 6px;
+			border: 1px solid #d1d5db;
+			box-sizing: border-box;
+		}
+		label {
+			font-size: 14px;
+		}
+	</style>
+</head>
+<body>
+	<!-- 頁首：標題 + 兩顆按鈕 -->
+	<header>
+		<h1>金融專業顧問</h1>
+		<p>用數據與專業，協助你做出更穩健的投資決策。</p>
+
+		<div style="margin-top:12px; display:flex; gap:8px; flex-wrap:wrap;">
+			<a href="https://docs.google.com/spreadsheets/d/1ZaUY382cilFntgHq9t0e8Yry_QtKhUAPbp7dYturZVs/edit?gid=162379510#gid=162379510"
+			   class="button primary"
+			   target="_blank"
+			   rel="noopener">
+				加入月費會員
+			</a>
+
+			<a href="#login"
+			   class="button">
+				會員登入
+			</a>
+		</div>
+	</header>
+
+	<main>
+		<!-- 區塊 1：最新市場觀察（左公開，右會員限定） -->
+		<section id="section-1" class="section">
+			<h2>最新市場觀察</h2>
+
+			<div style="display:flex; flex-wrap:wrap; gap:16px;">
+				<!-- 左側：公開內容（圖／表＋說明） / 左大右小：flex 比例 2:1 -->
+				<div style="flex:2 1 320px; min-width:0;">
+					<h3>今日／本週市場重點（公開）</h3>
+					<div style="margin-bottom:12px;">
+						<!-- 這裡可以換成實際的圖表圖片或嵌入圖表 -->
+						<div style="width:100%; aspect-ratio: 4 / 3; background:#e5e7eb; border-radius:8px; display:flex; align-items:center; justify-content:center; color:#6b7280; font-size:14px;">
+							公開圖表／走勢圖／數據圖位置
+						</div>
+					</div>
+					<p>
+						這個區塊可以放給所有訪客看的內容，例如指數走勢的大方向、當前市場主題、
+						或你希望公開分享的觀察重點，搭配簡短說明文字。
+					</p>
+				</div>
+
+				<!-- 右側：會員限定內容（標題可見，內容需付費） -->
+				<div class="member-only member-locked" style="flex:1 1 260px; min-width:0; position:relative;">
+					<h3>
+						進階觀察與操作思路（會員專屬）
+						<span class="member-badge">月費會員限定</span>
+					</h3>
+  					<div class="member-content">
+						<p>
+							這裡可以放更具體的進出場思維、風險控管重點、
+							以及搭配實際數字的情境推演，內容僅開放給完成登入且具有月費會員資格的讀者。
+						</p>
+						<p>
+							例如：在目前利率與成交量結構下，哪些產業或標的適合分批布局、
+							哪些訊號出現時需要降低部位，等等較具操作性的內容。
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- 區塊 2：專欄與投資論點（左公開，右會員限定） -->
+		<section id="section-2" class="section">
+			<h2>專欄與投資論點</h2>
+
+			<div style="display:flex; flex-wrap:wrap; gap:16px;">
+				<!-- 左側：公開內容（圖片／表格＋說明） / 左大右小 -->
+				<div style="flex:2 1 320px; min-width:0;">
+					<h3>公開專欄與重點摘要</h3>
+					<div style="margin-bottom:12px;">
+						<!-- 這裡可以換成實際圖片或圖表 -->
+						<div style="width:100%; aspect-ratio: 4 / 3; background:#e5e7eb; border-radius:8px; display:flex; align-items:center; justify-content:center; color:#6b7280; font-size:14px;">
+							公開圖表／表格／示意圖片位置
+						</div>
+					</div>
+					<p>
+						這個區塊可以放對所有訪客開放閱讀的內容，例如你對市場結構、
+						長期趨勢或資產配置理念的說明，搭配圖表或範例，協助讀者建立基本投資觀念。
+					</p>
+				</div>
+
+				<!-- 右側：會員限定內容（標題可見，內容需付費） -->
+				<div class="member-only member-locked" style="flex:1 1 260px; min-width:0; position:relative;">
+					<h3>
+						進階投資論點與實務案例（會員專屬）
+						<span class="member-badge">月費會員限定</span>
+					</h3>
+					<div class="member-content">
+						<p>
+							這裡可以放更具體的投資論點與實務操作案例，例如實際標的的觀察邏輯、
+							進出場情境、資金配置比例與風險控管方式等，僅提供給月費會員閱讀。
+						</p>
+						<p>
+							你也可以在這裡整理每週／每月的重點選股邏輯、產業輪動觀察，
+							讓已具備基礎觀念的會員，可以進一步看到你實際如何應用在市場上。
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- 區塊 4（原 3）：AI 分析與研究工具（直接嵌入 tw-stock-v3） -->
+		<section id="section-4" class="section">
+			<h2>AI 分析與研究工具</h2>
+			<p>
+				這個區塊直接在頁面中載入你自己開發的 tw-stock-v3 工具，
+				讓你在瀏覽市場資訊時，可以同時操作自己的分析介面。
+			</p>
+
+			<p style="margin-bottom:8px;">
+				<a href="http://tw-stock-v3.vercel.app"
+				   target="_blank"
+				   rel="noopener"
+				   class="button">
+					在新視窗開啟 tw-stock-v3 工具
+				</a>
+			</p>
+
+			<div style="position:relative;padding-bottom:80vh;height:0;overflow:hidden;border-radius:8px;border:1px solid #e5e7eb;background:#020617;">
+				<iframe src="http://tw-stock-v3.vercel.app"
+						title="tw-stock-v3 AI 分析工具"
+						style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
+						loading="lazy"></iframe>
+			</div>
+
+			<p style="font-size:13px;color:#6b7280;margin-top:8px;">
+				如果未來你更新了 tw-stock-v3 的功能，只要在這個網址上發布新版，
+				本頁的嵌入區塊就會自動顯示最新內容。
+			</p>
+		</section>
+
+		<!-- 加入月費會員區塊（Google 表單） -->
+		<section id="member-join" class="section">
+			<h2>加入月費會員</h2>
+			<p>
+				加入月費會員後，你將可解鎖專屬內容，包括最新市場觀察、
+				專欄與投資論點等內容，協助你更有系統地掌握市場。
+			</p>
+
+			<ul>
+				<li>公開＋進階版的市場觀察與圖表解讀</li>
+				<li>投資論點與實務案例解析</li>
+				<li>搭配外部工具與 AI 分析的完整流程</li>
+			</ul>
+
+			<a href="https://docs.google.com/spreadsheets/d/1ZaUY382cilFntgHq9t0e8Yry_QtKhUAPbp7dYturZVs/edit?gid=162379510#gid=162379510"
+			   class="button primary"
+			   target="_blank"
+			   rel="noopener">
+				加入月費會員
+			</a>
+		</section>
+
+		<!-- 會員登入區塊（接 Firebase Auth） -->
+		<section id="login" class="section">
+			<h2>會員登入</h2>
+			<p>
+				已是月費會員的朋友，請先登入帳號。系統會自動檢查會員資格，
+				通過後即可解鎖專屬內容。
+			</p>
+
+			<form id="login-form">
+				<div style="margin-bottom:8px;">
+					<label for="login-email">Email</label><br>
+					<input id="login-email"
+						   type="email"
+						   placeholder="請輸入註冊用的 Email">
+				</div>
+
+				<div style="margin-bottom:12px;">
+					<label for="login-password">密碼</label><br>
+					<input id="login-password"
+						   type="password"
+						   placeholder="請輸入密碼">
+				</div>
+
+				<button type="submit" class="button primary">
+					登入
+				</button>
+				<button type="button" id="logout-btn" class="button">
+					登出
+				</button>
+			</form>
+
+			<p id="member-status-text"
+			   style="margin-top:12px;font-size:14px;color:#4b5563;">
+				目前為訪客，部分內容僅限會員閱讀。
+			</p>
+		</section>
+	</main>
+
+	<footer>
+		<p>© 2025 金融專業顧問．所有權利保留</p>
+	</footer>
+
+	<!-- Firebase + 解鎖會員內容 Script（請換成你的專案設定） -->
+	<script type="module">
+		// 1. 匯入 Firebase SDK
+		import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+		import {
+			getAuth,
+			onAuthStateChanged,
+			signInWithEmailAndPassword,
+			signOut
+		} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+		import {
+			getFirestore,
+			doc,
+			getDoc
+		} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+
+		// 2. 替換成你自己的 Firebase 專案設定
+		const firebaseConfig = {
+			apiKey: "YOUR_API_KEY",
+			authDomain: "YOUR_PROJECT.firebaseapp.com",
+			projectId: "YOUR_PROJECT_ID"
+		};
+
+		// 3. 初始化 Firebase
+		const app = initializeApp(firebaseConfig);
+		const auth = getAuth(app);
+		const db = getFirestore(app);
+
+		// 4. 檢查是否為付費會員（讀 Firestore 的 users/{uid}）
+		async function isPaidMember(user) {
+			if (!user) return false;
+			const ref = doc(db, "users", user.uid);
+			const snap = await getDoc(ref);
+			if (!snap.exists()) return false;
+			const data = snap.data();
+			return data.isPaidMember === true || data.plan === "monthly";
+		}
+
+		// 5. 解鎖畫面上所有會員限定區塊
+		function unlockMemberSections() {
+			document.querySelectorAll(".member-only").forEach(el => {
+				el.classList.remove("member-locked");
+			});
+		}
+
+		// 6. 處理登入表單送出
+		async function handleLogin(event) {
+			event.preventDefault();
+			const email = document.querySelector("#login-email").value;
+		  
+
+			const password = document.querySelector("#login-password").value;
+
+			try {
+				await signInWithEmailAndPassword(auth, email, password);
+				// 之後 onAuthStateChanged 會被觸發
+			} catch (err) {
+				console.error(err);
+				alert("登入失敗，請檢查帳號密碼或稍後再試。");
+			}
+		}
+
+		// 7. 登出
+		async function handleLogout() {
+			await signOut(auth);
+			location.reload();
+		}
+
+		// 8. 綁定表單與按鈕事件
+		document.addEventListener("DOMContentLoaded", () => {
+			const loginForm = document.querySelector("#login-form");
+			if (loginForm) {
+				loginForm.addEventListener("submit", handleLogin);
+			}
+		 
+
+			const logoutBtn = document.querySelector("#logout-btn");
+			if (logoutBtn) {
+				logoutBtn.addEventListener("click", handleLogout);
+			}
+		});
+
+		// 9. 監聽登入狀態變化，自動解鎖內容
+		onAuthStateChanged(auth, async (user) => {
+			const statusEl = document.querySelector("#member-status-text");
+
+			if (!user) {
+				if (statusEl) {
+					statusEl.textContent = "目前為訪客，部分內容僅限會員閱讀。";
+				}
+				return;
+			}
+
+			if (statusEl) {
+				statusEl.textContent = "已登入，正在檢查會員資格…";
+			}
+
+		  
+
+			const member = await isPaidMember(user);
+
+			if (member) {
+				if (statusEl) {
+					statusEl.textContent = "已登入（會員），專屬內容已解鎖。";
+				}
+				unlockMemberSections();
+			} else {
+				if (statusEl) {
+					statusEl.textContent = "已登入（非會員），部分內容仍鎖定。";
+				}
+			}
+		});
+	</script>
+</body>
+</html>
