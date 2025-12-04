@@ -100,37 +100,33 @@
 	</style>
 </head>
 <body>
-	<!-- 頁首：標題 + 兩顆按鈕 -->
 	<header>
 		<h1>金融專業顧問</h1>
 		<p>用數據與專業，協助你做出更穩健的投資決策。</p>
 
 		<div style="margin-top:12px; display:flex; gap:8px; flex-wrap:wrap;">
 			<a href="https://docs.google.com/spreadsheets/d/1ZaUY382cilFntgHq9t0e8Yry_QtKhUAPbp7dYturZVs/edit?gid=162379510#gid=162379510"
-			   class="button primary"
-			   target="_blank"
-			   rel="noopener">
+			   class="button primary"
+			   target="_blank"
+			   rel="noopener">
 				加入月費會員
 			</a>
 
 			<a href="#login"
-			   class="button">
+			   class="button">
 				會員登入
 			</a>
 		</div>
 	</header>
 
 	<main>
-		<!-- 區塊 1：最新市場觀察（左公開，右會員限定） -->
 		<section id="section-1" class="section">
 			<h2>最新市場觀察</h2>
 
 			<div style="display:flex; flex-wrap:wrap; gap:16px;">
-				<!-- 左側：公開內容（圖／表＋說明） / 左大右小：flex 比例 2:1 -->
 				<div style="flex:2 1 320px; min-width:0;">
 					<h3>今日／本週市場重點（公開）</h3>
 					<div style="margin-bottom:12px;">
-						<!-- 這裡可以換成實際的圖表圖片或嵌入圖表 -->
 						<div style="width:100%; aspect-ratio: 4 / 3; background:#e5e7eb; border-radius:8px; display:flex; align-items:center; justify-content:center; color:#6b7280; font-size:14px;">
 							公開圖表／走勢圖／數據圖位置
 						</div>
@@ -141,13 +137,12 @@
 					</p>
 				</div>
 
-				<!-- 右側：會員限定內容（標題可見，內容需付費） -->
 				<div class="member-only member-locked" style="flex:1 1 260px; min-width:0; position:relative;">
 					<h3>
 						進階觀察與操作思路（會員專屬）
 						<span class="member-badge">月費會員限定</span>
 					</h3>
-  					<div class="member-content">
+  					<div class="member-content">
 						<p>
 							這裡可以放更具體的進出場思維、風險控管重點、
 							以及搭配實際數字的情境推演，內容僅開放給完成登入且具有月費會員資格的讀者。
@@ -161,16 +156,13 @@
 			</div>
 		</section>
 
-		<!-- 區塊 2：專欄與投資論點（左公開，右會員限定） -->
 		<section id="section-2" class="section">
 			<h2>專欄與投資論點</h2>
 
 			<div style="display:flex; flex-wrap:wrap; gap:16px;">
-				<!-- 左側：公開內容（圖片／表格＋說明） / 左大右小 -->
 				<div style="flex:2 1 320px; min-width:0;">
 					<h3>公開專欄與重點摘要</h3>
 					<div style="margin-bottom:12px;">
-						<!-- 這裡可以換成實際圖片或圖表 -->
 						<div style="width:100%; aspect-ratio: 4 / 3; background:#e5e7eb; border-radius:8px; display:flex; align-items:center; justify-content:center; color:#6b7280; font-size:14px;">
 							公開圖表／表格／示意圖片位置
 						</div>
@@ -181,7 +173,6 @@
 					</p>
 				</div>
 
-				<!-- 右側：會員限定內容（標題可見，內容需付費） -->
 				<div class="member-only member-locked" style="flex:1 1 260px; min-width:0; position:relative;">
 					<h3>
 						進階投資論點與實務案例（會員專屬）
@@ -201,7 +192,6 @@
 			</div>
 		</section>
 
-		<!-- 區塊 4（原 3）：AI 分析與研究工具（直接嵌入 tw-stock-v3） -->
 		<section id="section-4" class="section">
 			<h2>AI 分析與研究工具</h2>
 			<p>
@@ -211,9 +201,9 @@
 
 			<p style="margin-bottom:8px;">
 				<a href="http://tw-stock-v3.vercel.app"
-				   target="_blank"
-				   rel="noopener"
-				   class="button">
+				   target="_blank"
+				   rel="noopener"
+				   class="button">
 					在新視窗開啟 tw-stock-v3 工具
 				</a>
 			</p>
@@ -231,7 +221,6 @@
 			</p>
 		</section>
 
-		<!-- 加入月費會員區塊（Google 表單） -->
 		<section id="member-join" class="section">
 			<h2>加入月費會員</h2>
 			<p>
@@ -246,14 +235,13 @@
 			</ul>
 
 			<a href="https://docs.google.com/spreadsheets/d/1ZaUY382cilFntgHq9t0e8Yry_QtKhUAPbp7dYturZVs/edit?gid=162379510#gid=162379510"
-			   class="button primary"
-			   target="_blank"
-			   rel="noopener">
+			   class="button primary"
+			   target="_blank"
+			   rel="noopener">
 				加入月費會員
 			</a>
 		</section>
 
-		<!-- 會員登入區塊（接 Firebase Auth） -->
 		<section id="login" class="section">
 			<h2>會員登入</h2>
 			<p>
@@ -265,15 +253,15 @@
 				<div style="margin-bottom:8px;">
 					<label for="login-email">Email</label><br>
 					<input id="login-email"
-						   type="email"
-						   placeholder="請輸入註冊用的 Email">
+						   type="email"
+						   placeholder="請輸入註冊用的 Email">
 				</div>
 
 				<div style="margin-bottom:12px;">
 					<label for="login-password">密碼</label><br>
 					<input id="login-password"
-						   type="password"
-						   placeholder="請輸入密碼">
+						   type="password"
+						   placeholder="請輸入密碼">
 				</div>
 
 				<button type="submit" class="button primary">
@@ -285,7 +273,7 @@
 			</form>
 
 			<p id="member-status-text"
-			   style="margin-top:12px;font-size:14px;color:#4b5563;">
+			   style="margin-top:12px;font-size:14px;color:#4b5563;">
 				目前為訪客，部分內容僅限會員閱讀。
 			</p>
 		</section>
@@ -295,7 +283,6 @@
 		<p>© 2025 金融專業顧問．所有權利保留</p>
 	</footer>
 
-	<!-- Firebase + 解鎖會員內容 Script（請換成你的專案設定） -->
 	<script type="module">
 		// 1. 匯入 Firebase SDK
 		import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
@@ -344,7 +331,7 @@
 		async function handleLogin(event) {
 			event.preventDefault();
 			const email = document.querySelector("#login-email").value;
-		  
+		  
 
 			const password = document.querySelector("#login-password").value;
 
@@ -369,7 +356,7 @@
 			if (loginForm) {
 				loginForm.addEventListener("submit", handleLogin);
 			}
-		 
+		 
 
 			const logoutBtn = document.querySelector("#logout-btn");
 			if (logoutBtn) {
@@ -392,7 +379,7 @@
 				statusEl.textContent = "已登入，正在檢查會員資格…";
 			}
 
-		  
+		  
 
 			const member = await isPaidMember(user);
 
@@ -409,4 +396,13 @@
 		});
 	</script>
 </body>
-</html>
+</html>    以下是含有應用程式金鑰和 ID 的 Firebase 設定物件：// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyAo-5g9xYAIfo3mhwTgDJ776Z1920_5Dyk",
+  authDomain: "financial-adviser-page.firebaseapp.com",
+  projectId: "financial-adviser-page",
+  storageBucket: "financial-adviser-page.firebasestorage.app",
+  messagingSenderId: "66067018540",
+  appId: "1:66067018540:web:2d050afd873416b629f289",
+  measurementId: "G-B7XW43RHMV"
+};    
